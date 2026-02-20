@@ -1,0 +1,46 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code settings (optional)
+.vscode/
+
+# Ruff / lint cache
+.ruff_cache/
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# Large data files (optional)
+# Uncomment if you don't want to track dataset
+# *.csv
+
+# Build artifacts
+dist/
+build/
+
+# HTML exports (optional)
+# *.html
+
+# PDF exports (optional)
+# *.pdf
